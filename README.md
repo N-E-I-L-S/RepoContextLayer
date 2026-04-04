@@ -44,7 +44,11 @@ Resolve Dependency Injection                       |
 ```
                 User query 
                     ↓
-            Semantic embedding
+            Query Intent Classifier
+                    ↓
+             Retrieval Strategy
+                    ↓
+         BM25 Keyword + FAISS Semantic 
                     ↓
         Retrieve relevant documents
                     ↓
@@ -144,6 +148,4 @@ Resolve Dependency Injection                       |
 
 
 ## To Do:
-1. User Query intent detection
-2. Retrieval strategy based on query intent
-3. Cross-encoder for fine distinct ranking
+1. Cross-encoder for fine distinct ranking

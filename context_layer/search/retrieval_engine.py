@@ -188,7 +188,7 @@ def code_extractor(results):
 # ---------------- RUN ---------------- #
 
 if __name__ == "__main__":
-    query = "Do something I don't know how to do"
+    query = "change return type of placeOrder to return boolean"
 
     output = retrieval_engine(query, debug=True)
     snippets = code_extractor(output["results"])

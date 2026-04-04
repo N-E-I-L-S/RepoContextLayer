@@ -154,11 +154,11 @@
         "api_query": {
             "weights": {
                 "bm25": 0.4,
-                "semantic": 0.4,
-                "graph": 0.2
+                "semantic": 0.2,
+                "graph": 0.4
             },
             "graph": {
-                "depth": 1,
+                "depth": 2,
                 "max_nodes": 40
             },
             "top_k": {
@@ -214,9 +214,9 @@
         },
         "modification_request": {
             "weights": {
-                "bm25": 0.2,
-                "semantic": 0.5,
-                "graph": 0.3
+                "bm25": 0.3,
+                "semantic": 0.45,
+                "graph": 0.25
             },
             "graph": {
                 "depth": 2,
