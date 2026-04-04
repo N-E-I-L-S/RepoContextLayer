@@ -1,5 +1,22 @@
 {
-    "context_data":{
+    "context_data": {
         "path": "context_data/"
+    },
+    "model":{
+        "path": "intent_classification/intent_model"
+    },
+    "intent_categories": {
+        "code_lookup": {},
+        "code_explanation": {},
+        "execution_flow": {},
+        "dependency_search": {},
+        "architecture": {},
+        "debugging": {},
+        "api_query": {},
+        "data_model_query": {},
+        "configuration_query": {},
+        "modification_request": {},
+        "loaders_query": {},
+        "writers_query": {}
     }
 }
