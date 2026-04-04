@@ -58,14 +58,21 @@ function extractAnnotations(node, code) {
 
 function detectLayer(filePath, classNode, code) {
 
-    const lower = filePath.toLowerCase();
+    const lowerPath = filePath.toLowerCase();
 
-    if (lower.includes("\\controller\\")) return "controller";
-    if (lower.includes("\\service\\")) return "service";
-    if (lower.includes("\\repository\\")) return "repository";
-    if (lower.includes("\\dao\\")) return "dao";
-    if (lower.includes("\\dto\\")) return "dto";
-    if (lower.includes("\\model\\") || lower.includes("\\entity\\")) return "model";
+    const layerConfig = config.layers.file_name;
+    /* ---------------- FILE PATH BASED DETECTION ---------------- */
+
+    for (const [layerName, patterns] of Object.entries(layerConfig)) {
+
+        for (const pattern of patterns) {
+
+            // match folder names like /service/ or /config/
+            if (lowerPath.includes(`\\${pattern}\\`)) {
+                return layerName;
+            }
+        }
+    }
 
     const annotations = extractAnnotations(classNode, code);
 
@@ -75,7 +82,7 @@ function detectLayer(filePath, classNode, code) {
     if (annotations.includes("Repository")) return "repository";
     if (annotations.includes("Entity")) return "model";
 
-    return "unknown";
+    return "main";
 }
 
 /* ---------------- REPOSITORY MODEL ---------------- */

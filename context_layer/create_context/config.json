@@ -1,6 +1,38 @@
 {
-    "context_data":{
+    "context_data": {
         "path": "context_data/"
     },
-    "walker" : "../"
+    "walker": "../",
+    "layers": {
+        "file_name": {
+            "filter": [
+                "filter"
+            ],
+            "util": [
+                "util"
+            ],
+            "config": [
+                "config"
+            ],
+            "controller": [
+                "controller"
+            ],
+            "service": [
+                "service"
+            ],
+            "repository": [
+                "repository"
+            ],
+            "dao": [
+                "dao"
+            ],
+            "dto": [
+                "dto"
+            ],
+            "model": [
+                "entity",
+                "model"
+            ]
+        }
+    }
 }

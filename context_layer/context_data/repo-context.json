@@ -2,7 +2,7 @@
   {
     "id": "ApiGatewayApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ApiGatewayApplication",
     "method": "main",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\ApiGatewayApplication.java",
@@ -30,7 +30,7 @@
   {
     "id": "ApiGatewayApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ApiGatewayApplication",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\ApiGatewayApplication.java",
     "fields": [],
@@ -52,7 +52,7 @@
   {
     "id": "AuthFilter.apply",
     "type": "method",
-    "layer": "unknown",
+    "layer": "filter",
     "class": "AuthFilter",
     "method": "apply",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\filter\\AuthFilter.java",
@@ -116,7 +116,7 @@
   {
     "id": "AuthFilter",
     "type": "class",
-    "layer": "unknown",
+    "layer": "filter",
     "class": "AuthFilter",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\filter\\AuthFilter.java",
     "fields": [
@@ -160,7 +160,7 @@
   {
     "id": "Config",
     "type": "class",
-    "layer": "unknown",
+    "layer": "filter",
     "class": "Config",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\filter\\AuthFilter.java",
     "fields": [],
@@ -180,7 +180,7 @@
   {
     "id": "RouteValidator",
     "type": "class",
-    "layer": "unknown",
+    "layer": "filter",
     "class": "RouteValidator",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\filter\\RouteValidator.java",
     "fields": [
@@ -217,7 +217,7 @@
   {
     "id": "JwtUtil.validateToken",
     "type": "method",
-    "layer": "unknown",
+    "layer": "util",
     "class": "JwtUtil",
     "method": "validateToken",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\util\\JwtUtil.java",
@@ -249,7 +249,7 @@
   {
     "id": "JwtUtil.getSignKey",
     "type": "method",
-    "layer": "unknown",
+    "layer": "util",
     "class": "JwtUtil",
     "method": "getSignKey",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\util\\JwtUtil.java",
@@ -278,7 +278,7 @@
   {
     "id": "JwtUtil",
     "type": "class",
-    "layer": "unknown",
+    "layer": "util",
     "class": "JwtUtil",
     "file": "..\\api-gateway\\src\\main\\java\\com\\neil\\gateway\\util\\JwtUtil.java",
     "fields": [
@@ -306,7 +306,7 @@
   {
     "id": "ApiGatewayApplicationTests.contextLoads",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ApiGatewayApplicationTests",
     "method": "contextLoads",
     "file": "..\\api-gateway\\src\\test\\java\\com\\neil\\gateway\\ApiGatewayApplicationTests.java",
@@ -332,7 +332,7 @@
   {
     "id": "ApiGatewayApplicationTests",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ApiGatewayApplicationTests",
     "file": "..\\api-gateway\\src\\test\\java\\com\\neil\\gateway\\ApiGatewayApplicationTests.java",
     "fields": [],
@@ -354,7 +354,7 @@
   {
     "id": "AuthConfig.userDetailsService",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "AuthConfig",
     "method": "userDetailsService",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\AuthConfig.java",
@@ -380,7 +380,7 @@
   {
     "id": "AuthConfig.securityFilterChain",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "AuthConfig",
     "method": "securityFilterChain",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\AuthConfig.java",
@@ -418,7 +418,7 @@
   {
     "id": "AuthConfig.passwordEncoder",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "AuthConfig",
     "method": "passwordEncoder",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\AuthConfig.java",
@@ -444,7 +444,7 @@
   {
     "id": "AuthConfig.authenticationProvider",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "AuthConfig",
     "method": "authenticationProvider",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\AuthConfig.java",
@@ -483,7 +483,7 @@
   {
     "id": "AuthConfig.authenticationManager",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "AuthConfig",
     "method": "authenticationManager",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\AuthConfig.java",
@@ -517,7 +517,7 @@
   {
     "id": "AuthConfig",
     "type": "class",
-    "layer": "unknown",
+    "layer": "config",
     "class": "AuthConfig",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\AuthConfig.java",
     "fields": [],
@@ -543,7 +543,7 @@
   {
     "id": "CustomUserDetails.getAuthorities",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetails",
     "method": "getAuthorities",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetails.java",
@@ -571,7 +571,7 @@
   {
     "id": "CustomUserDetails.getPassword",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetails",
     "method": "getPassword",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetails.java",
@@ -599,7 +599,7 @@
   {
     "id": "CustomUserDetails.getUsername",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetails",
     "method": "getUsername",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetails.java",
@@ -627,7 +627,7 @@
   {
     "id": "CustomUserDetails.isAccountNonExpired",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetails",
     "method": "isAccountNonExpired",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetails.java",
@@ -653,7 +653,7 @@
   {
     "id": "CustomUserDetails.isAccountNonLocked",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetails",
     "method": "isAccountNonLocked",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetails.java",
@@ -679,7 +679,7 @@
   {
     "id": "CustomUserDetails.isCredentialsNonExpired",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetails",
     "method": "isCredentialsNonExpired",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetails.java",
@@ -705,7 +705,7 @@
   {
     "id": "CustomUserDetails.isEnabled",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetails",
     "method": "isEnabled",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetails.java",
@@ -731,7 +731,7 @@
   {
     "id": "CustomUserDetails",
     "type": "class",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetails",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetails.java",
     "fields": [
@@ -773,7 +773,7 @@
   {
     "id": "CustomUserDetailsService.loadUserByUsername",
     "type": "method",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetailsService",
     "method": "loadUserByUsername",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetailsService.java",
@@ -815,7 +815,7 @@
   {
     "id": "CustomUserDetailsService",
     "type": "class",
-    "layer": "unknown",
+    "layer": "config",
     "class": "CustomUserDetailsService",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\config\\CustomUserDetailsService.java",
     "fields": [
@@ -1127,7 +1127,7 @@
   {
     "id": "IdentityServiceApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "IdentityServiceApplication",
     "method": "main",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\IdentityServiceApplication.java",
@@ -1155,7 +1155,7 @@
   {
     "id": "IdentityServiceApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "IdentityServiceApplication",
     "file": "..\\identity-service\\src\\main\\java\\com\\neil\\identity\\IdentityServiceApplication.java",
     "fields": [],
@@ -1568,7 +1568,7 @@
   {
     "id": "IdentityServiceApplicationTests.contextLoads",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "IdentityServiceApplicationTests",
     "method": "contextLoads",
     "file": "..\\identity-service\\src\\test\\java\\com\\neil\\identity\\IdentityServiceApplicationTests.java",
@@ -1594,7 +1594,7 @@
   {
     "id": "IdentityServiceApplicationTests",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "IdentityServiceApplicationTests",
     "file": "..\\identity-service\\src\\test\\java\\com\\neil\\identity\\IdentityServiceApplicationTests.java",
     "fields": [],
@@ -1734,7 +1734,7 @@
   {
     "id": "InventoryServiceApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "InventoryServiceApplication",
     "method": "main",
     "file": "..\\inventory-service\\src\\main\\java\\com\\neil\\microservices\\inventory\\InventoryServiceApplication.java",
@@ -1762,7 +1762,7 @@
   {
     "id": "InventoryServiceApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "InventoryServiceApplication",
     "file": "..\\inventory-service\\src\\main\\java\\com\\neil\\microservices\\inventory\\InventoryServiceApplication.java",
     "fields": [],
@@ -2065,7 +2065,7 @@
   {
     "id": "InventoryServiceApplicationTests.contextLoads",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "InventoryServiceApplicationTests",
     "method": "contextLoads",
     "file": "..\\inventory-service\\src\\test\\java\\com\\neil\\microservices\\inventory\\InventoryServiceApplicationTests.java",
@@ -2091,7 +2091,7 @@
   {
     "id": "InventoryServiceApplicationTests",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "InventoryServiceApplicationTests",
     "file": "..\\inventory-service\\src\\test\\java\\com\\neil\\microservices\\inventory\\InventoryServiceApplicationTests.java",
     "fields": [],
@@ -2113,7 +2113,7 @@
   {
     "id": "TestcontainersConfiguration.mysqlContainer",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestcontainersConfiguration",
     "method": "mysqlContainer",
     "file": "..\\inventory-service\\src\\test\\java\\com\\neil\\microservices\\inventory\\TestcontainersConfiguration.java",
@@ -2141,7 +2141,7 @@
   {
     "id": "TestcontainersConfiguration",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestcontainersConfiguration",
     "file": "..\\inventory-service\\src\\test\\java\\com\\neil\\microservices\\inventory\\TestcontainersConfiguration.java",
     "fields": [],
@@ -2163,7 +2163,7 @@
   {
     "id": "TestInventoryServiceApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestInventoryServiceApplication",
     "method": "main",
     "file": "..\\inventory-service\\src\\test\\java\\com\\neil\\microservices\\inventory\\TestInventoryServiceApplication.java",
@@ -2193,7 +2193,7 @@
   {
     "id": "TestInventoryServiceApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestInventoryServiceApplication",
     "file": "..\\inventory-service\\src\\test\\java\\com\\neil\\microservices\\inventory\\TestInventoryServiceApplication.java",
     "fields": [],
@@ -2215,7 +2215,7 @@
   {
     "id": "NotificationServiceApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "NotificationServiceApplication",
     "method": "main",
     "file": "..\\notification-service\\src\\main\\java\\com\\neil\\notification\\NotificationServiceApplication.java",
@@ -2243,7 +2243,7 @@
   {
     "id": "NotificationServiceApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "NotificationServiceApplication",
     "file": "..\\notification-service\\src\\main\\java\\com\\neil\\notification\\NotificationServiceApplication.java",
     "fields": [],
@@ -2265,7 +2265,7 @@
   {
     "id": "OrderPlacedEvent",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "OrderPlacedEvent",
     "file": "..\\notification-service\\src\\main\\java\\com\\neil\\notification\\order\\OrderPlacedEvent.java",
     "fields": [
@@ -2357,7 +2357,7 @@
   {
     "id": "NotificationServiceApplicationTests.contextLoads",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "NotificationServiceApplicationTests",
     "method": "contextLoads",
     "file": "..\\notification-service\\src\\test\\java\\com\\neil\\notification\\NotificationServiceApplicationTests.java",
@@ -2383,7 +2383,7 @@
   {
     "id": "NotificationServiceApplicationTests",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "NotificationServiceApplicationTests",
     "file": "..\\notification-service\\src\\test\\java\\com\\neil\\notification\\NotificationServiceApplicationTests.java",
     "fields": [],
@@ -2405,7 +2405,7 @@
   {
     "id": "InventoryClient.isInStock",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "InventoryClient",
     "method": "isInStock",
     "file": "..\\order-service\\src\\main\\java\\com\\neil\\microservices\\order\\client\\InventoryClient.java",
@@ -2435,7 +2435,7 @@
   {
     "id": "InventoryClient.updateQuantity",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "InventoryClient",
     "method": "updateQuantity",
     "file": "..\\order-service\\src\\main\\java\\com\\neil\\microservices\\order\\client\\InventoryClient.java",
@@ -2464,7 +2464,7 @@
   {
     "id": "InventoryClient",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "InventoryClient",
     "file": "..\\order-service\\src\\main\\java\\com\\neil\\microservices\\order\\client\\InventoryClient.java",
     "fields": [],
@@ -2584,7 +2584,7 @@
   {
     "id": "OrderPlacedEvent",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "OrderPlacedEvent",
     "file": "..\\order-service\\src\\main\\java\\com\\neil\\microservices\\order\\event\\OrderPlacedEvent.java",
     "fields": [
@@ -2692,7 +2692,7 @@
   {
     "id": "OrderServiceApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "OrderServiceApplication",
     "method": "main",
     "file": "..\\order-service\\src\\main\\java\\com\\neil\\microservices\\order\\OrderServiceApplication.java",
@@ -2720,7 +2720,7 @@
   {
     "id": "OrderServiceApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "OrderServiceApplication",
     "file": "..\\order-service\\src\\main\\java\\com\\neil\\microservices\\order\\OrderServiceApplication.java",
     "fields": [],
@@ -2974,7 +2974,7 @@
   {
     "id": "OrderServiceApplicationTests.contextLoads",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "OrderServiceApplicationTests",
     "method": "contextLoads",
     "file": "..\\order-service\\src\\test\\java\\com\\neil\\microservices\\order\\OrderServiceApplicationTests.java",
@@ -3000,7 +3000,7 @@
   {
     "id": "OrderServiceApplicationTests",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "OrderServiceApplicationTests",
     "file": "..\\order-service\\src\\test\\java\\com\\neil\\microservices\\order\\OrderServiceApplicationTests.java",
     "fields": [],
@@ -3022,7 +3022,7 @@
   {
     "id": "TestcontainersConfiguration.mysqlContainer",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestcontainersConfiguration",
     "method": "mysqlContainer",
     "file": "..\\order-service\\src\\test\\java\\com\\neil\\microservices\\order\\TestcontainersConfiguration.java",
@@ -3050,7 +3050,7 @@
   {
     "id": "TestcontainersConfiguration",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestcontainersConfiguration",
     "file": "..\\order-service\\src\\test\\java\\com\\neil\\microservices\\order\\TestcontainersConfiguration.java",
     "fields": [],
@@ -3072,7 +3072,7 @@
   {
     "id": "TestOrderServiceApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestOrderServiceApplication",
     "method": "main",
     "file": "..\\order-service\\src\\test\\java\\com\\neil\\microservices\\order\\TestOrderServiceApplication.java",
@@ -3102,7 +3102,7 @@
   {
     "id": "TestOrderServiceApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestOrderServiceApplication",
     "file": "..\\order-service\\src\\test\\java\\com\\neil\\microservices\\order\\TestOrderServiceApplication.java",
     "fields": [],
@@ -3299,7 +3299,7 @@
   {
     "id": "ProductServiceApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ProductServiceApplication",
     "method": "main",
     "file": "..\\product-service\\src\\main\\java\\com\\neil\\microservices\\product\\ProductServiceApplication.java",
@@ -3327,7 +3327,7 @@
   {
     "id": "ProductServiceApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ProductServiceApplication",
     "file": "..\\product-service\\src\\main\\java\\com\\neil\\microservices\\product\\ProductServiceApplication.java",
     "fields": [],
@@ -3540,7 +3540,7 @@
   {
     "id": "ProductServiceApplicationTests.contextLoads",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ProductServiceApplicationTests",
     "method": "contextLoads",
     "file": "..\\product-service\\src\\test\\java\\com\\neil\\microservices\\product\\ProductServiceApplicationTests.java",
@@ -3566,7 +3566,7 @@
   {
     "id": "ProductServiceApplicationTests",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ProductServiceApplicationTests",
     "file": "..\\product-service\\src\\test\\java\\com\\neil\\microservices\\product\\ProductServiceApplicationTests.java",
     "fields": [],
@@ -3588,7 +3588,7 @@
   {
     "id": "TestcontainersConfiguration.mongoDbContainer",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestcontainersConfiguration",
     "method": "mongoDbContainer",
     "file": "..\\product-service\\src\\test\\java\\com\\neil\\microservices\\product\\TestcontainersConfiguration.java",
@@ -3617,7 +3617,7 @@
   {
     "id": "TestcontainersConfiguration",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestcontainersConfiguration",
     "file": "..\\product-service\\src\\test\\java\\com\\neil\\microservices\\product\\TestcontainersConfiguration.java",
     "fields": [],
@@ -3639,7 +3639,7 @@
   {
     "id": "TestProductServiceApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestProductServiceApplication",
     "method": "main",
     "file": "..\\product-service\\src\\test\\java\\com\\neil\\microservices\\product\\TestProductServiceApplication.java",
@@ -3669,7 +3669,7 @@
   {
     "id": "TestProductServiceApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "TestProductServiceApplication",
     "file": "..\\product-service\\src\\test\\java\\com\\neil\\microservices\\product\\TestProductServiceApplication.java",
     "fields": [],
@@ -3691,7 +3691,7 @@
   {
     "id": "ServiceRegistryApplication.main",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ServiceRegistryApplication",
     "method": "main",
     "file": "..\\service-registry\\src\\main\\java\\com\\neil\\Registry\\ServiceRegistryApplication.java",
@@ -3719,7 +3719,7 @@
   {
     "id": "ServiceRegistryApplication",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ServiceRegistryApplication",
     "file": "..\\service-registry\\src\\main\\java\\com\\neil\\Registry\\ServiceRegistryApplication.java",
     "fields": [],
@@ -3741,7 +3741,7 @@
   {
     "id": "ServiceRegistryApplicationTests.contextLoads",
     "type": "method",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ServiceRegistryApplicationTests",
     "method": "contextLoads",
     "file": "..\\service-registry\\src\\test\\java\\com\\neil\\Registry\\ServiceRegistryApplicationTests.java",
@@ -3767,7 +3767,7 @@
   {
     "id": "ServiceRegistryApplicationTests",
     "type": "class",
-    "layer": "unknown",
+    "layer": "main",
     "class": "ServiceRegistryApplicationTests",
     "file": "..\\service-registry\\src\\test\\java\\com\\neil\\Registry\\ServiceRegistryApplicationTests.java",
     "fields": [],
