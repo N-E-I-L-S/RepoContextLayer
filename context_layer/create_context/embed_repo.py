@@ -74,6 +74,7 @@ for item in repo:
         documents.append(doc.strip())
 
         metadata.append({
+            "index": item["index"],
             "id": item["id"],
             "type": "method",
             "layer": item.get("layer"),
@@ -107,6 +108,7 @@ for item in repo:
         documents.append(doc.strip())
 
         metadata.append({
+            "index": item["index"],
             "id": item["id"],
             "type": "class",
             "layer": item.get("layer"),
@@ -127,6 +129,7 @@ for item in repo:
         documents.append(doc.strip())
 
         metadata.append({
+            "index": item["index"],
             "id": item["id"],
             "type": "repository",
             "service": service,
@@ -147,12 +150,14 @@ for item in repo:
         documents.append(doc.strip())
 
         metadata.append({
+            "index": item["index"],
             "id": item["id"],
             "type": "model",
             "service": service,
             "class": item["id"],
             "file": normalize_path(item["file"])
         })
+
 
 print(f"Created {len(documents)} documents.")
 

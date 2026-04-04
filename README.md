@@ -50,9 +50,9 @@ Resolve Dependency Injection                       |
                     ↓
          BM25 Keyword + FAISS Semantic 
                     ↓
-        Retrieve relevant documents
+           Cross-Encoder Reranking 
                     ↓
-    Graph expansion using call graph
+      Graph expansion using call graph
                     ↓
         Relevant files and indices
                     ↓

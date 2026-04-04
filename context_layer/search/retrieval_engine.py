@@ -3,6 +3,7 @@ import os
 from intent_classifier import predict_intent
 from intent_strategy_resolver import resolve_strategy
 from code_extractor import extract_snippet
+from cross_encoder_reranker import rerank_with_ce
 
 # Import your existing search utilities
 from hybrid_search import (
@@ -130,16 +131,28 @@ def retrieval_engine(query, debug=False):
         w_semantic=weights["semantic"]
     )
 
-    # ---------------- STEP 3: SEED SELECTION ---------------- #
-    seed_count = max(3, int(len(fused_indices) * weights["graph"]))
-    top_indices = fused_indices[:seed_count]
+    # ---------------- STEP 3: BUILD CANDIDATE POOL ---------------- #
+    candidate_indices = fused_indices[:200]  # large pool
 
-    base_results, seeds = extract_seeds(top_indices)
+    candidates = [metadata[idx] for idx in candidate_indices]
 
-    # ---------------- STEP 4: GRAPH EXPANSION ---------------- #
+
+    # ---------------- STEP 4: CROSS-ENCODER RERANK ---------------- #
+    top_docs = rerank_with_ce(query, candidates, top_k=30)
+
+
+    # ---------------- STEP 5: SEED SELECTION ---------------- #
+    base_results = top_docs
+
+    seeds = []
+    for doc in top_docs:
+        if doc["type"] == "method":
+            seeds.append(f"{doc['class']}::{doc['method']}")
+
+    # ---------------- STEP 6: GRAPH EXPANSION ---------------- #
     expanded_results = get_graph_results(seeds, graph_depth)
 
-    # ---------------- STEP 5: MERGE ---------------- #
+    # ---------------- STEP 7: MERGE ---------------- #
     final_results = merge_results(base_results, expanded_results, weights)
 
     return {
@@ -190,7 +203,7 @@ def code_extractor(results):
 if __name__ == "__main__":
     query = "change return type of placeOrder to return boolean"
 
-    output = retrieval_engine(query, debug=True)
+    output = retrieval_engine(query)
     snippets = code_extractor(output["results"])
     
     print("\n=== EXTRACTED CODE SNIPPETS ===")

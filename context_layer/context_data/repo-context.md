@@ -22,6 +22,7 @@ Fields:
 - class
 - file
 - id
+- index
 - layer
 - location
 - method
@@ -39,6 +40,7 @@ Fields:
 - fields
 - file
 - id
+- index
 - injections
 - layer
 - location
@@ -52,6 +54,7 @@ Fields:
 - fields
 - file
 - id
+- index
 - layer
 - location
 - type
@@ -63,6 +66,7 @@ Fields:
 - class
 - file
 - id
+- index
 - layer
 - location
 - model

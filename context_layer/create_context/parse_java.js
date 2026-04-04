@@ -428,6 +428,10 @@ function runPass() {
         analyzeJavaFile(filePath);
     }
 
+    repoNodes.forEach((node, i) => {
+        node.index = i;
+    });
+
     fs.mkdirSync(CONTEXT_DATA_PATH, { recursive: true });
 
     fs.writeFileSync(

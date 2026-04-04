@@ -2,15 +2,15 @@
   "forward": {
     "ApiGatewayApplication.main": [],
     "AuthFilter.apply": [
-      "JwtUtil.validateToken",
-      "JwtService.validateToken",
-      "AuthController.validateToken",
       "AuthService.validateToken",
+      "JwtService.validateToken",
+      "JwtUtil.validateToken",
+      "AuthController.validateToken",
       "JwtUtil.getSignKey"
     ],
     "JwtUtil.validateToken": [
-      "JwtService.getSignKey",
-      "JwtUtil.getSignKey"
+      "JwtUtil.getSignKey",
+      "JwtService.getSignKey"
     ],
     "JwtUtil.getSignKey": [],
     "ApiGatewayApplicationTests.contextLoads": [],
@@ -65,9 +65,9 @@
       "ProductService.getAllProducts"
     ],
     "AuthController.validateToken": [
-      "JwtUtil.validateToken",
       "AuthService.validateToken",
       "JwtService.validateToken",
+      "JwtUtil.validateToken",
       "AuthService.saveUser",
       "AuthService.generateToken",
       "JwtService.generateToken",
@@ -102,9 +102,9 @@
       "InventoryRepository.findBySkuCode"
     ],
     "AuthService.validateToken": [
-      "JwtUtil.validateToken",
-      "AuthController.validateToken",
       "JwtService.validateToken",
+      "AuthController.validateToken",
+      "JwtUtil.validateToken",
       "UserRepository.findByName",
       "JwtService.generateToken",
       "JwtService.createToken",
@@ -113,8 +113,8 @@
       "InventoryRepository.findBySkuCode"
     ],
     "JwtService.validateToken": [
-      "JwtService.getSignKey",
       "JwtUtil.getSignKey",
+      "JwtService.getSignKey",
       "UserRepository.findByName",
       "InventoryRepository.existsBySkuCodeAndQuantityIsGreaterThanEqual",
       "InventoryRepository.findBySkuCode"
@@ -126,8 +126,8 @@
       "InventoryRepository.findBySkuCode"
     ],
     "JwtService.createToken": [
-      "JwtService.getSignKey",
       "JwtUtil.getSignKey",
+      "JwtService.getSignKey",
       "UserRepository.findByName",
       "InventoryRepository.existsBySkuCodeAndQuantityIsGreaterThanEqual",
       "InventoryRepository.findBySkuCode"
@@ -155,8 +155,8 @@
       "ProductService.getAllProducts"
     ],
     "InventoryController.updateQuantity": [
-      "InventoryClient.updateQuantity",
       "InventoryService.updateQuantity",
+      "InventoryClient.updateQuantity",
       "InventoryService.isInStock",
       "AuthService.saveUser",
       "AuthService.generateToken",
@@ -227,12 +227,12 @@
     ],
     "OrderServiceApplication.main": [],
     "OrderService.placeOrder": [
-      "InventoryClient.isInStock",
       "InventoryService.isInStock",
+      "InventoryClient.isInStock",
       "InventoryController.isInStock",
       "InventoryClient.updateQuantity",
-      "InventoryService.updateQuantity",
       "InventoryController.updateQuantity",
+      "InventoryService.updateQuantity",
       "UserRepository.findByName",
       "InventoryRepository.existsBySkuCodeAndQuantityIsGreaterThanEqual",
       "InventoryRepository.findBySkuCode"
@@ -287,10 +287,17 @@
     "ServiceRegistryApplicationTests.contextLoads": []
   },
   "reverse": {
-    "JwtUtil.validateToken": [
+    "AuthService.validateToken": [
       "AuthFilter.apply",
       "AuthController.validateToken",
-      "AuthService.validateToken"
+      "AuthController.addNewUser",
+      "AuthController.getToken",
+      "InventoryController.isInStock",
+      "InventoryController.updateQuantity",
+      "OrderController.placeOrder",
+      "OrderController.TestMapper",
+      "ProductController.createProduct",
+      "ProductController.getAllProducts"
     ],
     "JwtService.validateToken": [
       "AuthFilter.apply",
@@ -307,21 +314,20 @@
       "ProductController.createProduct",
       "ProductController.getAllProducts"
     ],
+    "JwtUtil.validateToken": [
+      "AuthFilter.apply",
+      "AuthController.validateToken",
+      "AuthService.validateToken"
+    ],
     "AuthController.validateToken": [
       "AuthFilter.apply",
       "AuthService.validateToken"
     ],
-    "AuthService.validateToken": [
-      "AuthFilter.apply",
-      "AuthController.validateToken",
-      "AuthController.addNewUser",
-      "AuthController.getToken",
-      "InventoryController.isInStock",
-      "InventoryController.updateQuantity",
-      "OrderController.placeOrder",
-      "OrderController.TestMapper",
-      "ProductController.createProduct",
-      "ProductController.getAllProducts"
+    "JwtUtil.getSignKey": [
+      "JwtUtil.validateToken",
+      "JwtService.validateToken",
+      "JwtService.createToken",
+      "AuthFilter.apply"
     ],
     "JwtService.getSignKey": [
       "JwtUtil.validateToken",
@@ -339,12 +345,6 @@
       "OrderController.TestMapper",
       "ProductController.createProduct",
       "ProductController.getAllProducts"
-    ],
-    "JwtUtil.getSignKey": [
-      "JwtUtil.validateToken",
-      "JwtService.validateToken",
-      "JwtService.createToken",
-      "AuthFilter.apply"
     ],
     "AuthConfig.userDetailsService": [
       "AuthConfig.authenticationProvider"
@@ -442,10 +442,6 @@
       "InventoryController.isInStock",
       "OrderService.placeOrder"
     ],
-    "InventoryClient.updateQuantity": [
-      "InventoryController.updateQuantity",
-      "OrderService.placeOrder"
-    ],
     "InventoryService.updateQuantity": [
       "InventoryController.updateQuantity",
       "OrderService.placeOrder",
@@ -457,6 +453,10 @@
       "OrderController.TestMapper",
       "ProductController.createProduct",
       "ProductController.getAllProducts"
+    ],
+    "InventoryClient.updateQuantity": [
+      "InventoryController.updateQuantity",
+      "OrderService.placeOrder"
     ],
     "InventoryRepository.existsBySkuCodeAndQuantityIsGreaterThanEqual": [
       "InventoryService.isInStock",

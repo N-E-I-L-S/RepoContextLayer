@@ -25,7 +25,8 @@
         "line": 16,
         "column": 2
       }
-    }
+    },
+    "index": 0
   },
   {
     "id": "ApiGatewayApplication",
@@ -47,7 +48,8 @@
         "line": 18,
         "column": 1
       }
-    }
+    },
+    "index": 1
   },
   {
     "id": "AuthFilter.apply",
@@ -111,7 +113,8 @@
         "line": 50,
         "column": 5
       }
-    }
+    },
+    "index": 2
   },
   {
     "id": "AuthFilter",
@@ -155,7 +158,8 @@
         "line": 55,
         "column": 1
       }
-    }
+    },
+    "index": 3
   },
   {
     "id": "Config",
@@ -175,7 +179,8 @@
         "line": 54,
         "column": 5
       }
-    }
+    },
+    "index": 4
   },
   {
     "id": "RouteValidator",
@@ -212,7 +217,8 @@
         "line": 28,
         "column": 1
       }
-    }
+    },
+    "index": 5
   },
   {
     "id": "JwtUtil.validateToken",
@@ -244,7 +250,8 @@
         "line": 23,
         "column": 5
       }
-    }
+    },
+    "index": 6
   },
   {
     "id": "JwtUtil.getSignKey",
@@ -273,7 +280,8 @@
         "line": 30,
         "column": 5
       }
-    }
+    },
+    "index": 7
   },
   {
     "id": "JwtUtil",
@@ -301,7 +309,8 @@
         "line": 31,
         "column": 1
       }
-    }
+    },
+    "index": 8
   },
   {
     "id": "ApiGatewayApplicationTests.contextLoads",
@@ -327,7 +336,8 @@
         "line": 11,
         "column": 2
       }
-    }
+    },
+    "index": 9
   },
   {
     "id": "ApiGatewayApplicationTests",
@@ -349,7 +359,8 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 10
   },
   {
     "id": "AuthConfig.userDetailsService",
@@ -375,7 +386,8 @@
         "line": 26,
         "column": 5
       }
-    }
+    },
+    "index": 11
   },
   {
     "id": "AuthConfig.securityFilterChain",
@@ -413,7 +425,8 @@
         "line": 36,
         "column": 5
       }
-    }
+    },
+    "index": 12
   },
   {
     "id": "AuthConfig.passwordEncoder",
@@ -439,7 +452,8 @@
         "line": 41,
         "column": 5
       }
-    }
+    },
+    "index": 13
   },
   {
     "id": "AuthConfig.authenticationProvider",
@@ -478,7 +492,8 @@
         "line": 49,
         "column": 5
       }
-    }
+    },
+    "index": 14
   },
   {
     "id": "AuthConfig.authenticationManager",
@@ -512,7 +527,8 @@
         "line": 54,
         "column": 5
       }
-    }
+    },
+    "index": 15
   },
   {
     "id": "AuthConfig",
@@ -538,7 +554,8 @@
         "line": 55,
         "column": 1
       }
-    }
+    },
+    "index": 16
   },
   {
     "id": "CustomUserDetails.getAuthorities",
@@ -566,7 +583,8 @@
         "line": 23,
         "column": 5
       }
-    }
+    },
+    "index": 17
   },
   {
     "id": "CustomUserDetails.getPassword",
@@ -594,7 +612,8 @@
         "line": 28,
         "column": 5
       }
-    }
+    },
+    "index": 18
   },
   {
     "id": "CustomUserDetails.getUsername",
@@ -622,7 +641,8 @@
         "line": 33,
         "column": 5
       }
-    }
+    },
+    "index": 19
   },
   {
     "id": "CustomUserDetails.isAccountNonExpired",
@@ -648,7 +668,8 @@
         "line": 38,
         "column": 5
       }
-    }
+    },
+    "index": 20
   },
   {
     "id": "CustomUserDetails.isAccountNonLocked",
@@ -674,7 +695,8 @@
         "line": 43,
         "column": 5
       }
-    }
+    },
+    "index": 21
   },
   {
     "id": "CustomUserDetails.isCredentialsNonExpired",
@@ -700,7 +722,8 @@
         "line": 48,
         "column": 5
       }
-    }
+    },
+    "index": 22
   },
   {
     "id": "CustomUserDetails.isEnabled",
@@ -726,7 +749,8 @@
         "line": 53,
         "column": 5
       }
-    }
+    },
+    "index": 23
   },
   {
     "id": "CustomUserDetails",
@@ -768,7 +792,8 @@
         "line": 54,
         "column": 1
       }
-    }
+    },
+    "index": 24
   },
   {
     "id": "CustomUserDetailsService.loadUserByUsername",
@@ -810,7 +835,8 @@
         "line": 21,
         "column": 5
       }
-    }
+    },
+    "index": 25
   },
   {
     "id": "CustomUserDetailsService",
@@ -842,7 +868,8 @@
         "line": 22,
         "column": 1
       }
-    }
+    },
+    "index": 26
   },
   {
     "id": "AuthController.addNewUser",
@@ -879,7 +906,8 @@
         "line": 24,
         "column": 5
       }
-    }
+    },
+    "index": 27
   },
   {
     "id": "AuthController.getToken",
@@ -943,7 +971,8 @@
         "line": 35,
         "column": 5
       }
-    }
+    },
+    "index": 28
   },
   {
     "id": "AuthController.validateToken",
@@ -980,7 +1009,8 @@
         "line": 41,
         "column": 5
       }
-    }
+    },
+    "index": 29
   },
   {
     "id": "AuthController",
@@ -1022,7 +1052,8 @@
         "line": 42,
         "column": 1
       }
-    }
+    },
+    "index": 30
   },
   {
     "id": "AuthRequest",
@@ -1051,7 +1082,8 @@
         "line": 15,
         "column": 1
       }
-    }
+    },
+    "index": 31
   },
   {
     "id": "User",
@@ -1088,7 +1120,8 @@
         "line": 20,
         "column": 1
       }
-    }
+    },
+    "index": 32
   },
   {
     "id": "User",
@@ -1122,7 +1155,8 @@
         "line": 20,
         "column": 1
       }
-    }
+    },
+    "index": 33
   },
   {
     "id": "IdentityServiceApplication.main",
@@ -1150,7 +1184,8 @@
         "line": 11,
         "column": 2
       }
-    }
+    },
+    "index": 34
   },
   {
     "id": "IdentityServiceApplication",
@@ -1172,7 +1207,8 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 35
   },
   {
     "id": "UserRepository.findByName",
@@ -1198,7 +1234,8 @@
         "line": 9,
         "column": 47
       }
-    }
+    },
+    "index": 36
   },
   {
     "id": "UserRepository",
@@ -1220,7 +1257,8 @@
         "line": 10,
         "column": 1
       }
-    }
+    },
+    "index": 37
   },
   {
     "id": "UserRepository",
@@ -1238,7 +1276,8 @@
         "line": 10,
         "column": 1
       }
-    }
+    },
+    "index": 38
   },
   {
     "id": "AuthService.saveUser",
@@ -1288,7 +1327,8 @@
         "line": 23,
         "column": 5
       }
-    }
+    },
+    "index": 39
   },
   {
     "id": "AuthService.generateToken",
@@ -1322,7 +1362,8 @@
         "line": 27,
         "column": 5
       }
-    }
+    },
+    "index": 40
   },
   {
     "id": "AuthService.validateToken",
@@ -1356,7 +1397,8 @@
         "line": 31,
         "column": 5
       }
-    }
+    },
+    "index": 41
   },
   {
     "id": "AuthService",
@@ -1406,7 +1448,8 @@
         "line": 34,
         "column": 1
       }
-    }
+    },
+    "index": 42
   },
   {
     "id": "JwtService.validateToken",
@@ -1438,7 +1481,8 @@
         "line": 25,
         "column": 5
       }
-    }
+    },
+    "index": 43
   },
   {
     "id": "JwtService.generateToken",
@@ -1466,7 +1510,8 @@
         "line": 31,
         "column": 5
       }
-    }
+    },
+    "index": 44
   },
   {
     "id": "JwtService.createToken",
@@ -1504,7 +1549,8 @@
         "line": 40,
         "column": 5
       }
-    }
+    },
+    "index": 45
   },
   {
     "id": "JwtService.getSignKey",
@@ -1533,7 +1579,8 @@
         "line": 45,
         "column": 5
       }
-    }
+    },
+    "index": 46
   },
   {
     "id": "JwtService",
@@ -1563,7 +1610,8 @@
         "line": 46,
         "column": 1
       }
-    }
+    },
+    "index": 47
   },
   {
     "id": "IdentityServiceApplicationTests.contextLoads",
@@ -1589,7 +1637,8 @@
         "line": 11,
         "column": 2
       }
-    }
+    },
+    "index": 48
   },
   {
     "id": "IdentityServiceApplicationTests",
@@ -1611,7 +1660,8 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 49
   },
   {
     "id": "InventoryController.isInStock",
@@ -1649,7 +1699,8 @@
         "line": 18,
         "column": 5
       }
-    }
+    },
+    "index": 50
   },
   {
     "id": "InventoryController.updateQuantity",
@@ -1696,7 +1747,8 @@
         "line": 23,
         "column": 5
       }
-    }
+    },
+    "index": 51
   },
   {
     "id": "InventoryController",
@@ -1729,7 +1781,8 @@
         "line": 25,
         "column": 1
       }
-    }
+    },
+    "index": 52
   },
   {
     "id": "InventoryServiceApplication.main",
@@ -1757,7 +1810,8 @@
         "line": 11,
         "column": 2
       }
-    }
+    },
+    "index": 53
   },
   {
     "id": "InventoryServiceApplication",
@@ -1779,7 +1833,8 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 54
   },
   {
     "id": "Inventory",
@@ -1812,7 +1867,8 @@
         "line": 21,
         "column": 1
       }
-    }
+    },
+    "index": 55
   },
   {
     "id": "Inventory",
@@ -1842,7 +1898,8 @@
         "line": 21,
         "column": 1
       }
-    }
+    },
+    "index": 56
   },
   {
     "id": "InventoryRepository.existsBySkuCodeAndQuantityIsGreaterThanEqual",
@@ -1869,7 +1926,8 @@
         "line": 9,
         "column": 91
       }
-    }
+    },
+    "index": 57
   },
   {
     "id": "InventoryRepository.findBySkuCode",
@@ -1895,7 +1953,8 @@
         "line": 10,
         "column": 54
       }
-    }
+    },
+    "index": 58
   },
   {
     "id": "InventoryRepository",
@@ -1918,7 +1977,8 @@
         "line": 12,
         "column": 1
       }
-    }
+    },
+    "index": 59
   },
   {
     "id": "InventoryRepository",
@@ -1936,7 +1996,8 @@
         "line": 12,
         "column": 1
       }
-    }
+    },
+    "index": 60
   },
   {
     "id": "InventoryService.isInStock",
@@ -1971,7 +2032,8 @@
         "line": 18,
         "column": 5
       }
-    }
+    },
+    "index": 61
   },
   {
     "id": "InventoryService.updateQuantity",
@@ -2027,7 +2089,8 @@
         "line": 31,
         "column": 5
       }
-    }
+    },
+    "index": 62
   },
   {
     "id": "InventoryService",
@@ -2060,7 +2123,8 @@
         "line": 32,
         "column": 1
       }
-    }
+    },
+    "index": 63
   },
   {
     "id": "InventoryServiceApplicationTests.contextLoads",
@@ -2086,7 +2150,8 @@
         "line": 13,
         "column": 2
       }
-    }
+    },
+    "index": 64
   },
   {
     "id": "InventoryServiceApplicationTests",
@@ -2108,7 +2173,8 @@
         "line": 15,
         "column": 1
       }
-    }
+    },
+    "index": 65
   },
   {
     "id": "TestcontainersConfiguration.mysqlContainer",
@@ -2136,7 +2202,8 @@
         "line": 16,
         "column": 2
       }
-    }
+    },
+    "index": 66
   },
   {
     "id": "TestcontainersConfiguration",
@@ -2158,7 +2225,8 @@
         "line": 18,
         "column": 1
       }
-    }
+    },
+    "index": 67
   },
   {
     "id": "TestInventoryServiceApplication.main",
@@ -2188,7 +2256,8 @@
         "line": 9,
         "column": 2
       }
-    }
+    },
+    "index": 68
   },
   {
     "id": "TestInventoryServiceApplication",
@@ -2210,7 +2279,8 @@
         "line": 11,
         "column": 1
       }
-    }
+    },
+    "index": 69
   },
   {
     "id": "NotificationServiceApplication.main",
@@ -2238,7 +2308,8 @@
         "line": 11,
         "column": 2
       }
-    }
+    },
+    "index": 70
   },
   {
     "id": "NotificationServiceApplication",
@@ -2260,7 +2331,8 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 71
   },
   {
     "id": "OrderPlacedEvent",
@@ -2289,7 +2361,8 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 72
   },
   {
     "id": "NotificationService.listen",
@@ -2325,7 +2398,8 @@
         "line": 21,
         "column": 5
       }
-    }
+    },
+    "index": 73
   },
   {
     "id": "NotificationService",
@@ -2352,7 +2426,8 @@
         "line": 22,
         "column": 1
       }
-    }
+    },
+    "index": 74
   },
   {
     "id": "NotificationServiceApplicationTests.contextLoads",
@@ -2378,7 +2453,8 @@
         "line": 11,
         "column": 2
       }
-    }
+    },
+    "index": 75
   },
   {
     "id": "NotificationServiceApplicationTests",
@@ -2400,7 +2476,8 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 76
   },
   {
     "id": "InventoryClient.isInStock",
@@ -2430,7 +2507,8 @@
         "line": 13,
         "column": 84
       }
-    }
+    },
+    "index": 77
   },
   {
     "id": "InventoryClient.updateQuantity",
@@ -2459,7 +2537,8 @@
         "line": 16,
         "column": 77
       }
-    }
+    },
+    "index": 78
   },
   {
     "id": "InventoryClient",
@@ -2482,7 +2561,8 @@
         "line": 17,
         "column": 1
       }
-    }
+    },
+    "index": 79
   },
   {
     "id": "OrderController.placeOrder",
@@ -2520,7 +2600,8 @@
         "line": 25,
         "column": 5
       }
-    }
+    },
+    "index": 80
   },
   {
     "id": "OrderController.TestMapper",
@@ -2546,7 +2627,8 @@
         "line": 30,
         "column": 5
       }
-    }
+    },
+    "index": 81
   },
   {
     "id": "OrderController",
@@ -2579,7 +2661,8 @@
         "line": 31,
         "column": 1
       }
-    }
+    },
+    "index": 82
   },
   {
     "id": "OrderPlacedEvent",
@@ -2608,7 +2691,8 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 83
   },
   {
     "id": "Order",
@@ -2649,7 +2733,8 @@
         "line": 27,
         "column": 1
       }
-    }
+    },
+    "index": 84
   },
   {
     "id": "Order",
@@ -2687,7 +2772,8 @@
         "line": 27,
         "column": 1
       }
-    }
+    },
+    "index": 85
   },
   {
     "id": "OrderServiceApplication.main",
@@ -2715,7 +2801,8 @@
         "line": 14,
         "column": 2
       }
-    }
+    },
+    "index": 86
   },
   {
     "id": "OrderServiceApplication",
@@ -2737,7 +2824,8 @@
         "line": 16,
         "column": 1
       }
-    }
+    },
+    "index": 87
   },
   {
     "id": "OrderRepository",
@@ -2757,7 +2845,8 @@
         "line": 7,
         "column": 1
       }
-    }
+    },
+    "index": 88
   },
   {
     "id": "OrderRepository",
@@ -2775,7 +2864,8 @@
         "line": 7,
         "column": 1
       }
-    }
+    },
+    "index": 89
   },
   {
     "id": "OrderService.placeOrder",
@@ -2917,7 +3007,8 @@
         "line": 59,
         "column": 5
       }
-    }
+    },
+    "index": 90
   },
   {
     "id": "OrderService",
@@ -2969,7 +3060,8 @@
         "line": 60,
         "column": 1
       }
-    }
+    },
+    "index": 91
   },
   {
     "id": "OrderServiceApplicationTests.contextLoads",
@@ -2995,7 +3087,8 @@
         "line": 13,
         "column": 2
       }
-    }
+    },
+    "index": 92
   },
   {
     "id": "OrderServiceApplicationTests",
@@ -3017,7 +3110,8 @@
         "line": 15,
         "column": 1
       }
-    }
+    },
+    "index": 93
   },
   {
     "id": "TestcontainersConfiguration.mysqlContainer",
@@ -3045,7 +3139,8 @@
         "line": 16,
         "column": 2
       }
-    }
+    },
+    "index": 94
   },
   {
     "id": "TestcontainersConfiguration",
@@ -3067,7 +3162,8 @@
         "line": 18,
         "column": 1
       }
-    }
+    },
+    "index": 95
   },
   {
     "id": "TestOrderServiceApplication.main",
@@ -3097,7 +3193,8 @@
         "line": 9,
         "column": 2
       }
-    }
+    },
+    "index": 96
   },
   {
     "id": "TestOrderServiceApplication",
@@ -3119,7 +3216,8 @@
         "line": 11,
         "column": 1
       }
-    }
+    },
+    "index": 97
   },
   {
     "id": "ProductController.createProduct",
@@ -3156,7 +3254,8 @@
         "line": 22,
         "column": 5
       }
-    }
+    },
+    "index": 98
   },
   {
     "id": "ProductController.getAllProducts",
@@ -3190,7 +3289,8 @@
         "line": 27,
         "column": 5
       }
-    }
+    },
+    "index": 99
   },
   {
     "id": "ProductController",
@@ -3223,7 +3323,8 @@
         "line": 28,
         "column": 1
       }
-    }
+    },
+    "index": 100
   },
   {
     "id": "Product",
@@ -3260,7 +3361,8 @@
         "line": 24,
         "column": 1
       }
-    }
+    },
+    "index": 101
   },
   {
     "id": "Product",
@@ -3294,7 +3396,8 @@
         "line": 24,
         "column": 1
       }
-    }
+    },
+    "index": 102
   },
   {
     "id": "ProductServiceApplication.main",
@@ -3322,7 +3425,8 @@
         "line": 13,
         "column": 2
       }
-    }
+    },
+    "index": 103
   },
   {
     "id": "ProductServiceApplication",
@@ -3344,7 +3448,8 @@
         "line": 15,
         "column": 1
       }
-    }
+    },
+    "index": 104
   },
   {
     "id": "ProductRepository",
@@ -3364,7 +3469,8 @@
         "line": 9,
         "column": 1
       }
-    }
+    },
+    "index": 105
   },
   {
     "id": "ProductRepository",
@@ -3382,7 +3488,8 @@
         "line": 9,
         "column": 1
       }
-    }
+    },
+    "index": 106
   },
   {
     "id": "ProductService.createProduct",
@@ -3463,7 +3570,8 @@
         "line": 31,
         "column": 5
       }
-    }
+    },
+    "index": 107
   },
   {
     "id": "ProductService.getAllProducts",
@@ -3502,7 +3610,8 @@
         "line": 37,
         "column": 5
       }
-    }
+    },
+    "index": 108
   },
   {
     "id": "ProductService",
@@ -3535,7 +3644,8 @@
         "line": 39,
         "column": 1
       }
-    }
+    },
+    "index": 109
   },
   {
     "id": "ProductServiceApplicationTests.contextLoads",
@@ -3561,7 +3671,8 @@
         "line": 13,
         "column": 2
       }
-    }
+    },
+    "index": 110
   },
   {
     "id": "ProductServiceApplicationTests",
@@ -3583,7 +3694,8 @@
         "line": 15,
         "column": 1
       }
-    }
+    },
+    "index": 111
   },
   {
     "id": "TestcontainersConfiguration.mongoDbContainer",
@@ -3612,7 +3724,8 @@
         "line": 16,
         "column": 2
       }
-    }
+    },
+    "index": 112
   },
   {
     "id": "TestcontainersConfiguration",
@@ -3634,7 +3747,8 @@
         "line": 18,
         "column": 1
       }
-    }
+    },
+    "index": 113
   },
   {
     "id": "TestProductServiceApplication.main",
@@ -3664,7 +3778,8 @@
         "line": 9,
         "column": 2
       }
-    }
+    },
+    "index": 114
   },
   {
     "id": "TestProductServiceApplication",
@@ -3686,7 +3801,8 @@
         "line": 11,
         "column": 1
       }
-    }
+    },
+    "index": 115
   },
   {
     "id": "ServiceRegistryApplication.main",
@@ -3714,7 +3830,8 @@
         "line": 13,
         "column": 2
       }
-    }
+    },
+    "index": 116
   },
   {
     "id": "ServiceRegistryApplication",
@@ -3736,7 +3853,8 @@
         "line": 15,
         "column": 1
       }
-    }
+    },
+    "index": 117
   },
   {
     "id": "ServiceRegistryApplicationTests.contextLoads",
@@ -3762,7 +3880,8 @@
         "line": 11,
         "column": 2
       }
-    }
+    },
+    "index": 118
   },
   {
     "id": "ServiceRegistryApplicationTests",
@@ -3784,6 +3903,7 @@
         "line": 13,
         "column": 1
       }
-    }
+    },
+    "index": 119
   }
 ]
