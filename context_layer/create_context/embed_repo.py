@@ -4,24 +4,43 @@ import faiss
 import os
 from sentence_transformers import SentenceTransformer
 
+# -------------------------
+# Load model
+# -------------------------
 model = SentenceTransformer("BAAI/bge-base-en-v1.5")
 
-
+# -------------------------
+# Load config
+# -------------------------
 configPath = os.path.join(os.path.dirname(__file__), "config.json")
 with open(configPath, "r") as f:
     config = json.load(f)
 
 CONTEXT_DATA_PATH = config["context_data"]["path"]
 
+# -------------------------
+# Helpers
+# -------------------------
 def detect_service(file_path):
     parts = file_path.split("/")
     return parts[1] if len(parts) > 1 else parts[0]
 
-
 def normalize_path(path):
     return path.replace("\\", "/")
 
+# -------------------------
+# Import embedding document generators
+# -------------------------
+from embedding_documents import (
+    get_method_doc,
+    get_class_doc,
+    get_repository_doc,
+    get_model_doc
+)
 
+# -------------------------
+# Load repo context
+# -------------------------
 with open(f"{CONTEXT_DATA_PATH}repo-context.json", "r", encoding="utf-8") as f:
     repo = json.load(f)
 
@@ -31,44 +50,26 @@ metadata = []
 # -------------------------
 # Create documents
 # -------------------------
-
 for item in repo:
 
     service = detect_service(normalize_path(item["file"]))
 
     # ---------------- METHOD ----------------
-
     if item["type"] == "method":
 
         call_list = []
-
         for c in item.get("calls", []):
             if isinstance(c, dict):
-                call_list.append(c["target"])
+                call_list.append(c.get("target", ""))
             else:
                 call_list.append(c)
 
-        doc = f"""
-Spring microservice method.
-
-Service: {service}
-Layer: {item.get('layer','')}
-
-Class: {item['class']}
-Method: {item['method']}
-Return Type: {item.get('returnType','')}
-
-Calls:
-{', '.join(call_list)}
-
-Reads:
-{', '.join(item.get('reads', []))}
-
-Writes:
-{', '.join(item.get('writes', []))}
-Annotations:
-{', '.join(item.get('annotations', []))}
-"""
+        doc = get_method_doc(
+            item=item,
+            service=service,
+            normalize_path=normalize_path,
+            call_list=call_list
+        )
 
         documents.append(doc.strip())
 
@@ -83,7 +84,6 @@ Annotations:
         })
 
     # ---------------- CLASS ----------------
-
     elif item["type"] == "class":
 
         field_list = [
@@ -96,23 +96,13 @@ Annotations:
             for inj in item.get("injections", [])
         ]
 
-        doc = f"""
-Spring microservice class.
-
-Service: {service}
-Layer: {item.get('layer','')}
-
-Class: {item['class']}
-
-Fields:
-{', '.join(field_list)}
-
-Injected Dependencies:
-{', '.join(injection_list)}
-
-Methods:
-{', '.join(item.get('methods', []))}
-"""
+        doc = get_class_doc(
+            item=item,
+            service=service,
+            normalize_path=normalize_path,
+            field_list=field_list,
+            injection_list=injection_list
+        )
 
         documents.append(doc.strip())
 
@@ -126,17 +116,13 @@ Methods:
         })
 
     # ---------------- REPOSITORY ----------------
-
     elif item["type"] == "repository":
 
-        doc = f"""
-Spring Data repository.
-
-Service: {service}
-
-Repository: {item['class']}
-Model: {item.get('model','')}
-"""
+        doc = get_repository_doc(
+            item=item,
+            service=service,
+            normalize_path=normalize_path
+        )
 
         documents.append(doc.strip())
 
@@ -150,16 +136,13 @@ Model: {item.get('model','')}
         })
 
     # ---------------- MODEL ----------------
-
     elif item["type"] == "model":
 
-        doc = f"""
-JPA entity model.
-
-Service: {service}
-
-Model Class: {item['id']}
-"""
+        doc = get_model_doc(
+            item=item,
+            service=service,
+            normalize_path=normalize_path
+        )
 
         documents.append(doc.strip())
 
@@ -171,13 +154,11 @@ Model Class: {item['id']}
             "file": normalize_path(item["file"])
         })
 
-
 print(f"Created {len(documents)} documents.")
 
 # -------------------------
 # Generate embeddings
 # -------------------------
-
 embeddings = model.encode(
     documents,
     batch_size=32,
@@ -195,7 +176,6 @@ print("Embedding shape:", embeddings.shape)
 dimension = embeddings.shape[1]
 
 index = faiss.IndexFlatIP(dimension)
-
 index.add(embeddings)
 
 faiss.write_index(index, f"{CONTEXT_DATA_PATH}repo_index.faiss")

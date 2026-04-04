@@ -144,6 +144,6 @@ Resolve Dependency Injection                       |
 
 
 ## To Do:
-1. Implement BM25 for keyword matching
-2. User Query intent detection
-3. Retrieval strategy based on query intent
+1. User Query intent detection
+2. Retrieval strategy based on query intent
+3. Cross-encoder for fine distinct ranking

@@ -3,9 +3,9 @@
     "ApiGatewayApplication.main": [],
     "AuthFilter.apply": [
       "AuthController.validateToken",
-      "JwtService.validateToken",
       "JwtUtil.validateToken",
       "AuthService.validateToken",
+      "JwtService.validateToken",
       "JwtUtil.getSignKey"
     ],
     "JwtUtil.validateToken": [
@@ -50,8 +50,8 @@
     "AuthController.getToken": [
       "CustomUserDetails.getUsername",
       "CustomUserDetails.getPassword",
-      "AuthService.generateToken",
       "JwtService.generateToken",
+      "AuthService.generateToken",
       "AuthService.saveUser",
       "AuthService.validateToken",
       "JwtService.validateToken",
@@ -65,9 +65,9 @@
       "ProductService.getAllProducts"
     ],
     "AuthController.validateToken": [
-      "JwtUtil.validateToken",
-      "AuthService.validateToken",
       "JwtService.validateToken",
+      "AuthService.validateToken",
+      "JwtUtil.validateToken",
       "AuthService.saveUser",
       "AuthService.generateToken",
       "JwtService.generateToken",
@@ -102,9 +102,9 @@
       "InventoryRepository.findBySkuCode"
     ],
     "AuthService.validateToken": [
-      "JwtUtil.validateToken",
       "JwtService.validateToken",
       "AuthController.validateToken",
+      "JwtUtil.validateToken",
       "UserRepository.findByName",
       "JwtService.generateToken",
       "JwtService.createToken",
@@ -155,8 +155,8 @@
       "ProductService.getAllProducts"
     ],
     "InventoryController.updateQuantity": [
-      "InventoryClient.updateQuantity",
       "InventoryService.updateQuantity",
+      "InventoryClient.updateQuantity",
       "InventoryService.isInStock",
       "AuthService.saveUser",
       "AuthService.generateToken",
@@ -227,9 +227,9 @@
     ],
     "OrderServiceApplication.main": [],
     "OrderService.placeOrder": [
+      "InventoryController.isInStock",
       "InventoryClient.isInStock",
       "InventoryService.isInStock",
-      "InventoryController.isInStock",
       "InventoryController.updateQuantity",
       "InventoryClient.updateQuantity",
       "InventoryService.updateQuantity",
@@ -291,12 +291,14 @@
       "AuthFilter.apply",
       "AuthService.validateToken"
     ],
-    "JwtService.validateToken": [
+    "JwtUtil.validateToken": [
       "AuthFilter.apply",
       "AuthController.validateToken",
-      "AuthService.validateToken",
-      "AuthService.saveUser",
-      "AuthService.generateToken",
+      "AuthService.validateToken"
+    ],
+    "AuthService.validateToken": [
+      "AuthFilter.apply",
+      "AuthController.validateToken",
       "AuthController.addNewUser",
       "AuthController.getToken",
       "InventoryController.isInStock",
@@ -306,14 +308,12 @@
       "ProductController.createProduct",
       "ProductController.getAllProducts"
     ],
-    "JwtUtil.validateToken": [
+    "JwtService.validateToken": [
       "AuthFilter.apply",
       "AuthController.validateToken",
-      "AuthService.validateToken"
-    ],
-    "AuthService.validateToken": [
-      "AuthFilter.apply",
-      "AuthController.validateToken",
+      "AuthService.validateToken",
+      "AuthService.saveUser",
+      "AuthService.generateToken",
       "AuthController.addNewUser",
       "AuthController.getToken",
       "InventoryController.isInStock",
@@ -386,8 +386,11 @@
       "AuthController.getToken",
       "AuthService.saveUser"
     ],
-    "AuthService.generateToken": [
+    "JwtService.generateToken": [
       "AuthController.getToken",
+      "AuthService.generateToken",
+      "AuthService.saveUser",
+      "AuthService.validateToken",
       "AuthController.addNewUser",
       "AuthController.validateToken",
       "InventoryController.isInStock",
@@ -397,11 +400,8 @@
       "ProductController.createProduct",
       "ProductController.getAllProducts"
     ],
-    "JwtService.generateToken": [
+    "AuthService.generateToken": [
       "AuthController.getToken",
-      "AuthService.generateToken",
-      "AuthService.saveUser",
-      "AuthService.validateToken",
       "AuthController.addNewUser",
       "AuthController.validateToken",
       "InventoryController.isInStock",
@@ -442,10 +442,6 @@
       "InventoryController.isInStock",
       "OrderService.placeOrder"
     ],
-    "InventoryClient.updateQuantity": [
-      "InventoryController.updateQuantity",
-      "OrderService.placeOrder"
-    ],
     "InventoryService.updateQuantity": [
       "InventoryController.updateQuantity",
       "OrderService.placeOrder",
@@ -457,6 +453,10 @@
       "OrderController.TestMapper",
       "ProductController.createProduct",
       "ProductController.getAllProducts"
+    ],
+    "InventoryClient.updateQuantity": [
+      "InventoryController.updateQuantity",
+      "OrderService.placeOrder"
     ],
     "InventoryRepository.existsBySkuCodeAndQuantityIsGreaterThanEqual": [
       "InventoryService.isInStock",

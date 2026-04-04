@@ -94,16 +94,23 @@ def semantic_search(query, top_k=TOP_K):
 
     return results
 
-# ---------------- FUSION (RRF) ---------------- #
-
-def reciprocal_rank_fusion(bm25_res, semantic_res, k=60):
+# ---------------- WEIGHTED FUSION (RRF) ---------------- #
+def reciprocal_rank_fusion(
+    bm25_res,
+    semantic_res,
+    k=60,
+    w_bm25=1.0,
+    w_semantic=1.0
+):
     scores = {}
 
+    # BM25 contribution
     for rank, (idx, _) in enumerate(bm25_res):
-        scores[idx] = scores.get(idx, 0) + 1 / (k + rank)
+        scores[idx] = scores.get(idx, 0) + w_bm25 * (1 / (k + rank))
 
+    # Semantic contribution
     for rank, (idx, _) in enumerate(semantic_res):
-        scores[idx] = scores.get(idx, 0) + 1 / (k + rank)
+        scores[idx] = scores.get(idx, 0) + w_semantic * (1 / (k + rank))
 
     ranked = sorted(scores.items(), key=lambda x: x[1], reverse=True)
     return [idx for idx, _ in ranked]
@@ -132,14 +139,19 @@ def expand_graph(nodes, depth=1):
     return visited
 
 # ---------------- FINAL SEARCH ---------------- #
-
 def hybrid_search(query):
-    # 1. BM25 + Semantic
     bm25_res = bm25_search(query)
     semantic_res = semantic_search(query)
 
-    # 2. Fuse
-    fused_indices = reciprocal_rank_fusion(bm25_res, semantic_res)
+    w_bm25 = 1.2
+    w_semantic = 1.0
+
+    fused_indices = reciprocal_rank_fusion(
+        bm25_res,
+        semantic_res,
+        w_bm25=w_bm25,
+        w_semantic=w_semantic
+    )
 
     # 3. Take top seeds
     top_indices = fused_indices[:TOP_K]

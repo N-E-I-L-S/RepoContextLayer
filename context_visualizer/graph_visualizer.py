@@ -5,7 +5,7 @@ from pyvis.network import Network
 # -------------------------
 # Load graph JSON
 # -------------------------
-with open("../parser/context_data/call_graph.json", "r", encoding="utf-8") as f:
+with open("..context_layer/context_data/call_graph.json", "r", encoding="utf-8") as f:
     data = json.load(f)
 
 forward = data["forward"]

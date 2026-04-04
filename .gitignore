@@ -2,4 +2,4 @@ order-service/mysql/mysql.sock
 node_modules
 .idea
 __pycache__
-# context_data
+context_layer/context_data
