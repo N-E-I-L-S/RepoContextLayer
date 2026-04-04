@@ -8,23 +8,23 @@ BASE_DIR = os.path.dirname(__file__)
 with open(os.path.join(BASE_DIR, "config.json")) as f:
     config = json.load(f)
 
-print(config)
 model_path = config["model"]["path"]
 
 tokenizer = AutoTokenizer.from_pretrained(model_path)
 model = AutoModelForSequenceClassification.from_pretrained(model_path)
 
 id2label = model.config.id2label
-def predict_intent(query, t1=0.7, t2=0.5, alpha=0.15, beta=0.1):
+
+
+def predict_intent(query, t1=0.7, t2=0.5, alpha=0.15, beta=0.1, debug=False):
     inputs = tokenizer(query, return_tensors="pt", truncation=True, padding=True)
-    
+
     with torch.no_grad():
         outputs = model(**inputs)
-    
-    logits = outputs.logits
-    probs = torch.softmax(logits, dim=1)[0]  # shape: (num_classes,)
 
-    # Sort probabilities (descending)
+    logits = outputs.logits
+    probs = torch.softmax(logits, dim=1)[0]
+
     sorted_probs, sorted_indices = torch.sort(probs, descending=True)
 
     top_idx = sorted_indices[0].item()
@@ -36,9 +36,10 @@ def predict_intent(query, t1=0.7, t2=0.5, alpha=0.15, beta=0.1):
     top_label = id2label[top_idx]
     second_label = id2label[second_idx]
 
-    # Debug print
-    for i in range(len(id2label)):
-        print(f"{id2label[i]}: {probs[i].item():.4f}")
+    if debug:
+        print("---- Intent Probabilities ----")
+        for i in range(len(id2label)):
+            print(f"{id2label[i]}: {probs[i].item():.4f}")
 
     # Decision logic
     if top_prob >= t1:
@@ -77,4 +78,9 @@ def predict_intent(query, t1=0.7, t2=0.5, alpha=0.15, beta=0.1):
             "confidence": selected_confidences,
             "rule": "low_confidence_cluster"
         }
-print(predict_intent("change return"))
+
+
+# Example usage
+if __name__ == "__main__":
+    result = predict_intent("change return", debug=True)
+    print(result)

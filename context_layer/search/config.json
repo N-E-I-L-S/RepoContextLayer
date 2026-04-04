@@ -2,21 +2,277 @@
     "context_data": {
         "path": "context_data/"
     },
-    "model":{
+    "model": {
         "path": "intent_classification/intent_model"
     },
-    "intent_categories": {
-        "code_lookup": {},
-        "code_explanation": {},
-        "execution_flow": {},
-        "dependency_search": {},
-        "architecture": {},
-        "debugging": {},
-        "api_query": {},
-        "data_model_query": {},
-        "configuration_query": {},
-        "modification_request": {},
-        "loaders_query": {},
-        "writers_query": {}
+    "global": {
+        "default_weights": {
+            "bm25": 0.33,
+            "semantic": 0.33,
+            "graph": 0.34
+        },
+        "confidence": {
+            "high": 0.75,
+            "medium": 0.55
+        },
+        "fusion": {
+            "strategy": "rrf",
+            "k": 60
+        }
+    },
+    "intent_configs": {
+        "code_lookup": {
+            "weights": {
+                "bm25": 0.6,
+                "semantic": 0.3,
+                "graph": 0.1
+            },
+            "graph": {
+                "depth": 1,
+                "max_nodes": 20
+            },
+            "top_k": {
+                "bm25": 15,
+                "semantic": 10,
+                "graph": 5
+            },
+            "field_boosts": {
+                "method_name": 2.0,
+                "class_name": 2.0
+            },
+            "query_boost": [
+                "where",
+                "find",
+                "locate"
+            ]
+        },
+        "code_explanation": {
+            "weights": {
+                "bm25": 0.2,
+                "semantic": 0.6,
+                "graph": 0.2
+            },
+            "graph": {
+                "depth": 1,
+                "max_nodes": 30
+            },
+            "top_k": {
+                "bm25": 5,
+                "semantic": 20,
+                "graph": 10
+            },
+            "graph_focus": [
+                "calls",
+                "used_by"
+            ],
+            "rerank_strategy": "semantic_first"
+        },
+        "execution_flow": {
+            "weights": {
+                "bm25": 0.1,
+                "semantic": 0.3,
+                "graph": 0.6
+            },
+            "graph": {
+                "depth": 3,
+                "max_nodes": 100
+            },
+            "top_k": {
+                "bm25": 5,
+                "semantic": 10,
+                "graph": 25
+            },
+            "graph_focus": [
+                "calls",
+                "flows_to"
+            ],
+            "path_mode": true
+        },
+        "dependency_search": {
+            "weights": {
+                "bm25": 0.2,
+                "semantic": 0.2,
+                "graph": 0.6
+            },
+            "graph": {
+                "depth": 3,
+                "max_nodes": 120
+            },
+            "top_k": {
+                "bm25": 5,
+                "semantic": 10,
+                "graph": 30
+            },
+            "graph_focus": [
+                "imports",
+                "references"
+            ]
+        },
+        "architecture": {
+            "weights": {
+                "bm25": 0.1,
+                "semantic": 0.5,
+                "graph": 0.4
+            },
+            "graph": {
+                "depth": 2,
+                "max_nodes": 80
+            },
+            "top_k": {
+                "bm25": 5,
+                "semantic": 20,
+                "graph": 20
+            },
+            "graph_focus": [
+                "module_relations",
+                "layer_connections"
+            ]
+        },
+        "debugging": {
+            "weights": {
+                "bm25": 0.5,
+                "semantic": 0.3,
+                "graph": 0.2
+            },
+            "graph": {
+                "depth": 2,
+                "max_nodes": 50
+            },
+            "top_k": {
+                "bm25": 20,
+                "semantic": 10,
+                "graph": 10
+            },
+            "query_boost": [
+                "error",
+                "exception",
+                "null",
+                "fail"
+            ],
+            "rerank_strategy": "bm25_first"
+        },
+        "api_query": {
+            "weights": {
+                "bm25": 0.4,
+                "semantic": 0.4,
+                "graph": 0.2
+            },
+            "graph": {
+                "depth": 1,
+                "max_nodes": 40
+            },
+            "top_k": {
+                "bm25": 10,
+                "semantic": 15,
+                "graph": 10
+            },
+            "field_boosts": {
+                "endpoint": 2.0,
+                "controller": 1.5
+            }
+        },
+        "data_model_query": {
+            "weights": {
+                "bm25": 0.3,
+                "semantic": 0.3,
+                "graph": 0.4
+            },
+            "graph": {
+                "depth": 2,
+                "max_nodes": 80
+            },
+            "top_k": {
+                "bm25": 10,
+                "semantic": 10,
+                "graph": 20
+            },
+            "graph_focus": [
+                "entity_relations",
+                "foreign_keys"
+            ]
+        },
+        "configuration_query": {
+            "weights": {
+                "bm25": 0.6,
+                "semantic": 0.3,
+                "graph": 0.1
+            },
+            "graph": {
+                "depth": 0,
+                "max_nodes": 10
+            },
+            "top_k": {
+                "bm25": 20,
+                "semantic": 10,
+                "graph": 0
+            },
+            "query_boost": [
+                "config",
+                "yml",
+                "properties"
+            ]
+        },
+        "modification_request": {
+            "weights": {
+                "bm25": 0.2,
+                "semantic": 0.5,
+                "graph": 0.3
+            },
+            "graph": {
+                "depth": 2,
+                "max_nodes": 60
+            },
+            "top_k": {
+                "bm25": 5,
+                "semantic": 20,
+                "graph": 15
+            },
+            "graph_focus": [
+                "impacted_nodes"
+            ],
+            "impact_analysis": true
+        },
+        "loaders_query": {
+            "weights": {
+                "bm25": 0.5,
+                "semantic": 0.3,
+                "graph": 0.2
+            },
+            "graph": {
+                "depth": 1,
+                "max_nodes": 30
+            },
+            "top_k": {
+                "bm25": 15,
+                "semantic": 10,
+                "graph": 10
+            },
+            "pattern_hint": [
+                "get",
+                "fetch",
+                "load"
+            ]
+        },
+        "writers_query": {
+            "weights": {
+                "bm25": 0.5,
+                "semantic": 0.3,
+                "graph": 0.2
+            },
+            "graph": {
+                "depth": 1,
+                "max_nodes": 30
+            },
+            "top_k": {
+                "bm25": 15,
+                "semantic": 10,
+                "graph": 10
+            },
+            "pattern_hint": [
+                "set",
+                "update",
+                "save"
+            ]
+        }
     }
 }
