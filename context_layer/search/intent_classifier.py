@@ -16,7 +16,7 @@ model = AutoModelForSequenceClassification.from_pretrained(model_path)
 id2label = model.config.id2label
 
 
-def predict_intent(query, t1=0.7, t2=0.5, alpha=0.15, beta=0.1, debug=False):
+def predict_intent(query, t1=0.7, t2=0.5, alpha=0.25, beta=0.1, debug=False):
     inputs = tokenizer(query, return_tensors="pt", truncation=True, padding=True)
 
     with torch.no_grad():

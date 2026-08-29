@@ -48,7 +48,7 @@ def resolve_strategy(intent_output):
     intents = intent_output["intent"]
     confidences = intent_output["confidence"]
     rule = intent_output["rule"]
-
+    print(f"Resolved intents: {intents} with confidences {confidences} using rule: {rule}")
     weights = get_final_weights(intents, confidences, config)
     graph_depth = get_graph_config(intents, config)
     topk = get_topk_config(intents, config)
@@ -67,7 +67,7 @@ def resolve_strategy(intent_output):
 if __name__ == "__main__":
     from intent_classifier import predict_intent
 
-    query = "change return"
+    query = "Change return type of placeOrder to return boolean"
     intent_output = predict_intent(query)
 
     strategy = resolve_strategy(intent_output)
